@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/style.css">
+    
+</head>
+<body class="weather-bg">
+
+  <div class="container min-vh-100 d-flex align-items-center justify-content-center">
+    <div class="col-xl-5 col-lg-6 col-md-8 col-sm-10">
+
+      <div class="card weather-card shadow-lg border-0">
+        <div class="card-body p-4">
+
+          <!-- Title -->
+          <h3 class="text-center fw-bold text-glow mb-4">
+            🌤 Weather Forecast
+          </h3>
+
+          <!-- Search -->
+          <div class="row g-2 mb-4">
+            <div class="col-8">
+              <input type="text"
+                     class="form-control form-control-lg search-box"
+                     id="text"
+                     placeholder="Enter city name">
+            </div>
+            <div class="col-4 d-grid">
+              <button class="btn btn-danger btn-lg search-btn" onclick="ch()">
+                Check
+              </button>
+            </div>
+          </div>
+
+          <!-- Icon -->
+          <div class="text-center">
+            <img src="./images/clear.png" class="weather-icon mb-3" alt="" id="img">
+          </div>
+
+          <!-- Temp -->
+          <h1 class="text-center fw-bold display-4 text-glow">
+            <span id="temp">32 °C</span>
+          </h1>
+
+          <!-- City -->
+          <p class="text-center city-name mb-4" id="city">
+            Delhi
+          </p>
+
+          <!-- Info -->
+          <div class="row text-center info-box">
+
+            <div class="col-6">
+              <img src="./images/humidity.png" class="info-icon">
+              <p class="mb-0">Humidity</p>
+              <h5 id="humi">20%</h5>
+            </div>
+
+            <div class="col-6">
+              <img src="./images/wind.png" class="info-icon">
+              <p class="mb-0">Wind Speed</p>
+              <h5 id="speed">10 km/h</h5>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+
+</html>

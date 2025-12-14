@@ -1,0 +1,75 @@
+/* Background */
+.weather-bg{
+    background: radial-gradient(circle at top,#1e3c72,#2a5298,#000);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.weather-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(-8px); }
+}
+
+/* Search */
+.search-box{
+    background: rgba(255,255,255,0.15);
+    border: none;
+    color: #fff;
+    border-radius: 50px;
+}
+.search-box::placeholder{
+    color: #ddd;
+}
+.search-box:focus{
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 0 15px rgba(255,0,0,0.6);
+    color: #fff;
+}
+
+/* Button */
+.search-btn{
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.5);
+    transition: 0.3s;
+}
+.search-btn:hover{
+    transform: scale(1.05);
+}
+
+/* Text Glow */
+.text-glow{
+    color: #fff;
+    text-shadow: 0 0 20px rgba(0,255,255,0.7);
+}
+
+/* Weather Icon */
+.weather-icon{
+    width: 130px;
+    filter: drop-shadow(0 0 20px rgba(255,255,255,0.6));
+}
+
+/* City */
+.city-name{
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    color: #ffc107;
+}
+
+/* Info */
+.info-box{
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 15px;
+}
+.info-icon{
+    width: 40px;
+    margin-bottom: 5px;
+}
